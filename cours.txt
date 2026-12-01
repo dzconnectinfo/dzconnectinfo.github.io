@@ -9,11 +9,11 @@
 # Une ligne mal tapée ou un chiffre aberrant (ex. 2770 au lieu de 277) est ignoré.
 # Pour retirer une ligne, mettre un # devant.
 
-date: 2026-11-30 10H00
-EUR: 275 / 278
-USD: 253 / 255
-GBP: 315 / 318
-CAD: 174.5 / 176
-OR 18 carats: 22 120
-OR 21 carats: 25 810
+date: 2026-12-01 10H00
+EUR: 276 / 278
+USD: 253 / 256
+GBP: 314 / 316
+CAD: 175 / 176.5
+OR 18 carats: 22 250
+OR 21 carats: 25 960
 OR Cassé: 20 000
