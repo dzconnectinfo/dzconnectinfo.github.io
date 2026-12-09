@@ -11,9 +11,9 @@
 
 date: 2026-12-08 10H00
 EUR: 276 / 278
-USD: 251 / 253
-GBP: 310 / 312
+USD: 251 / 254
+GBP: 311 / 313
 CAD: 176 / 177
-OR 18 carats: 22 770
-OR 21 carats: 26 560
+OR 18 carats: 22 840
+OR 21 carats: 26 640
 OR Cassé: 20 000
