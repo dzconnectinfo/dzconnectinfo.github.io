@@ -10,10 +10,10 @@
 # Pour retirer une ligne, mettre un # devant.
 
 date: 2026-12-20 10H00
-EUR: 274 / 276
-USD: 250 / 253
-GBP: 310 / 314
-CAD: 175.5 / 176.5
-OR 18 carats: 22 120
-OR 21 carats: 25 800
+EUR: 275 / 277
+USD: 251 / 254
+GBP: 312 / 316
+CAD: 176 / 177.5
+OR 18 carats: 22 020
+OR 21 carats: 25 690
 OR Cassé: 
